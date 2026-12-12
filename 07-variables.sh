@@ -1,8 +1,15 @@
 #!/bin/bash
 
 #VAR_NAME=$(command)
+#DATE=$(date)
+#echo "Timestamp executed is: $DATE"
 
-DATE=$(date)
+START_TIME=$(date +%s)
 
+sleep 10
 
-echo "Timestamp executed is: $DATE"
+END_TIME=$(date +%s)
+
+TOTAL_TIME= $(($START_TIME-$END_TIME))
+
+echo "Script executed in: $TOTAL_TIME in seconds"
