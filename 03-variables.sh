@@ -1,9 +1,9 @@
 #!/bin/bash
 
-# no space between befor or after equal.
+# no space before or after equal.
 
-PERSON1=Shiva
-PERSON2=Ram
+PERSON1=Ram
+PERSON2=Hanuman
 
 echo "$PERSON1:: Hi $PERSON2, How are you?"
 echo "$PERSON2:: Hello $PERSON1, I'm fine, what about you?"
