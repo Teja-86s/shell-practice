@@ -10,6 +10,6 @@ SUM=$(($NUMBER1+$NUMBER2+$NAME))
 
 echo "SUM is: ${SUM}"
 
-LEADERS=("Modi","Rahul""."Trump","Putin")
+LEADERS=("Modi" "Rahul" "Trump" "Putin")
 
 echo "All LEADERS: ${LEADERS[@]}"
