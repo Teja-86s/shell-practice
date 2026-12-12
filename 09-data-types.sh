@@ -12,4 +12,4 @@ echo "SUM is: ${SUM}"
 
 LEADERS=("Modi","Rahul""."Trump","Putin")
 
-echo "All LEADERS is: ${LEADERS[@]}"
+echo "All LEADERS: ${LEADERS[@]}"
