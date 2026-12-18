@@ -1,0 +1,17 @@
+#!/bin/bash
+
+echo " Please enter the number:"
+read NUMBER
+
+if [ $(($NUMBER % 2)) -eq 0 ]; then
+    echo "Given number $NUMBER is EVEN"
+else
+    echo "Given number $NUMBER is ODD"
+fi
+
+
+
+# take the number
+# divide by 2 and get the reminder
+# if it is equal to 0 then it is even
+# otherwise it is odd

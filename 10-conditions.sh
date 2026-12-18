@@ -1,10 +1,5 @@
 #!/bin/bash
 
-# number<10
-# given number is less than 10
-# else
-# given number is greater than or equal to 10
-
 NUMBER=$1 #HERE PASSING argument as 1
 
 if [ $NUMBER -lt 10 ]; then
@@ -19,3 +14,8 @@ else
 # -gt = greater than
 # -eq = equal to
 # -ne = not equal to
+
+# number<10
+# given number is less than 10
+# else
+# given number is greater than or equal to 10
