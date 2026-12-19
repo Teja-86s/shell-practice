@@ -11,10 +11,10 @@ SCRIPT_NAME=$( echo $0 | cut -d "." -f1 )
 LOG_FILE="$LOGS_FOLDER/$SCRIPT_NAME.log" # /var/log/shell-script/16-logs.log
 
 mkdir -p $LOGS_FOLDER
-    echo "Script started executed at: $(date)" | tee -a $LOG_FILE
+echo "Script started executed at: $(date)" | tee -a $LOG_FILE
 
 if [ $USERID -ne 0 ]; then
-    echo "ERROR:: Please run this script with root privelege" | tee -a $LOG_FILE
+    echo "ERROR:: Please run this script with root privelege"
     exit 1 # FAILURE is other than 0
 fi
 
@@ -27,30 +27,30 @@ VALIDATE () {  # functions receive inputs through args just like shell script ar
     fi
 }
 
-dnf list installed mysql
+dnf list installed mysql &>>$LOG_FILE
 # install MYSQL if it not found (error present)
 if [ $? -ne 0 ]; then
-    dnf install mysql -y &>>LOG FILE
+    dnf install mysql -y &>>$LOG_FILE
     VALIDATE $? "MYSQL"
 else #Already installed then skip
     echo -e "MYSQL already exist ... $Y SKIPPING $N" | tee -a $LOG_FILE
 fi
 
 
-dnf list installed nginx
+dnf list installed nginx &>>$LOG_FILE
 
 if [ $? -ne 0 ]; then
-    dnf install nginx -y &>>LOG FILE
+    dnf install nginx -y &>>$LOG_FILE
     VALIDATE $? "NGINX"
 else
     echo -e "nginx already exist ... $Y SKIPPING $N" | tee -a $LOG_FILE
 fi
 
 
-dnf list installed python3
+dnf list installed python3 &>>$LOG_FILE
 
 if [ $? -ne 0 ]; then
-    dnf install python3 -y &>>LOG FILE
+    dnf install python3 -y &>>$LOG_FILE
     VALIDATE $? "python3"
 else
     echo -e "python3 already exist ... $Y SKIPPING $N" | tee -a $LOG_FILE
