@@ -7,3 +7,7 @@ N="\e[0m"
 
 echo -e "$G hello world $N"
 echo "Please check this color"
+
+# SUCCESS - Green
+# FAILURE - Red
+# SKIP - Yellow
