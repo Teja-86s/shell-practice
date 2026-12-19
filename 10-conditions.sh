@@ -8,7 +8,7 @@ elif
     echo "Given number $NUMBER is equal to 10"
 else
     echo "Given number $NUMBER is greater than to 10"
-
+fi
 
 # -lt = less than
 # -gt = greater than
