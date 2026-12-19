@@ -7,7 +7,7 @@ if [ $USERID -ne 0 ]; then
     exit 1 # FAILURE is other than 0
 fi
 
-VALIDATE () {  # functions receive inputs through args just like shell script args
+VALIDATE () {  # functions receive inputs through args just like shell script args and we need to call the functions individually then only it will execute
     if [ $1 -ne 0 ]; then
         echo "ERROR:: Installing $2 is FAILURE"
         exit 1
