@@ -2,10 +2,12 @@
 
 NUMBER=$1 #HERE PASSING argument as 1
 
-if [ $NUMBER -lt 10 ]; then
-    echo "Given number $NUMBER is less than 10"
+if [ $NUMBER -lt 20 ]; then
+    echo "Given number $NUMBER is less than 20"
+elif [ $NUMBER -eq 20 ]; then
+    echo " Given number $NUMBER is equal to 20"
 else
-    echo "Given number $NUMBER is greater or equal to 10"
+    echo "Given number $NUMBER is greater than 10"
 fi
 
 # -lt = less than
