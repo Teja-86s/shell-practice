@@ -55,3 +55,6 @@ if [ $? -ne 0 ]; then
 else
     echo -e "python3 already exist ... $Y SKIPPING $N" | tee -a $LOG_FILE
 fi
+
+
+# less /var/log/shell-script/16-logs.log ->here we are able to see the entire logs data for the script and also logs couldn't consider the colors internally.
