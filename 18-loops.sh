@@ -46,5 +46,5 @@ done
 # check below syntax to get to know the package came to loop or not
 # for package in $@
 # do
-#     echo"package is: $package"
+#echo"package is: dollarpackage
 # done
