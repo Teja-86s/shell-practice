@@ -28,10 +28,6 @@ VALIDATE () {  # functions receive inputs through args just like shell script ar
 }
 
 #$@-All variables passed to the script
-for i in {1..5}
-do
-    echo $i
-done
 
 for package in $@
 do 
