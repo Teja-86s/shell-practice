@@ -31,18 +31,13 @@ VALIDATE () {  # functions receive inputs through args just like shell script ar
 
 for package in $@
 do 
-    #check package is already installed or not if exit status is 0, already installed. -ne 0 need to install it
+    #check package is already installed or not # if exit status is 0, already installed. -ne 0 need to install it 
     dnf list install $package" &>>$LOG_FILE
-
-    if [ $? -ne 0 ];then
+ 
+    if [ $? -ne 0 ]; then
         dnf install $package -y &>>$LOG_FILE
         VALIDATE $? "$package"
     else # already installed then skip
         echo -e "$package already installed ... $Y SKIPPING $N" | tee -a $LOG_FILE
     fi
-done    
-
-# check below syntax to get to know the package came to loop or not
-# for package in $@
-# do
-# echopackage is: dollarpackage and done at the last
+done   
